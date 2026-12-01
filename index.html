@@ -3,8 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Personal website of Nithin Gopinath, a Computer Science student at Cornell University interested in software, product, AI/ML, and FinTech." />
   <title>Nithin Gopinath</title>
+  <meta name="description" content="Nithin Gopinath studies Computer Science at Cornell and builds AI agent tools: TapeGrade, open-source fixes to TraceRoot, and BrandX with Kappa Theta Pi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nithin Gopinath" />
+  <meta property="og:description" content="Cornell CS student building AI agent tools and open-source software." />
+  <meta property="og:url" content="https://ngopinath1.github.io/" />
+  <meta property="og:image" content="https://ngopinath1.github.io/images/tapegrade.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='%23fff' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,10 +19,10 @@
     <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Nithin Gopinath home">NG</a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+        <a href="#work">Work</a>
+        <a href="#earlier">Earlier</a>
+        <a href="#leadership">Leadership</a>
         <a href="#skills">Skills</a>
-        <a href="#interests">Interests</a>
         <a class="nav-resume" href="Nithin_Gopinath_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
       </nav>
     </div>
@@ -28,11 +35,11 @@
           <p class="eyebrow">Computer Science @ Cornell University · Class of 2030</p>
           <h1>Nithin<br />Gopinath.</h1>
           <p class="hero-copy">
-            I like building things at the intersection of software, product, and technology.
-            I’m especially interested in software engineering, AI/ML, FinTech, startups, and app development.
+            I build software around AI agents: a film-analysis scouting tool for fantasy basketball,
+            fixes to an open-source agent observability platform, and a brand-intelligence pipeline with my Kappa Theta Pi project team.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">See my work</a>
+            <a class="button primary" href="#work">See my work</a>
             <a class="button secondary" href="Nithin_Gopinath_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
           </div>
           <div class="social-links" aria-label="Social links">
@@ -45,88 +52,83 @@
         <aside class="snapshot" aria-label="Quick profile">
           <div class="snapshot-top">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Fall 2026</span>
+            <span>Now</span>
           </div>
           <dl>
             <div>
-              <dt>School</dt>
-              <dd>Cornell University</dd>
+              <dt>Studying</dt>
+              <dd>Computer Science, B.A.<br />Cornell University</dd>
             </div>
             <div>
-              <dt>Major</dt>
-              <dd>Computer Science, B.A.</dd>
+              <dt>Building</dt>
+              <dd>TapeGrade · BrandX</dd>
             </div>
             <div>
-              <dt>From</dt>
-              <dd>Brambleton, Virginia</dd>
+              <dt>Contributing</dt>
+              <dd>TraceRoot (open source)</dd>
             </div>
             <div>
-              <dt>Currently</dt>
-              <dd>Kappa Theta Pi · Delta Class<br />Phi Chi Theta · Phi Class</dd>
+              <dt>Member</dt>
+              <dd>Kappa Theta Pi · Phi Chi Theta</dd>
             </div>
           </dl>
         </aside>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container split-section">
-        <div>
-          <p class="section-kicker">01 / Background</p>
-          <h2>A little about me.</h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            I’m a first-year student in Cornell’s College of Arts &amp; Sciences studying Computer Science.
-            This semester, I’m taking Object-Oriented Programming &amp; Data Structures and Linear Algebra alongside courses in human development and the Spanish Civil War.
-          </p>
-          <p>
-            Before Cornell, I spent a lot of time building, teaching, and leading: co-founding a software project,
-            competing in rocketry and cybersecurity, running coding workshops, and helping lead a student nonprofit.
-            I’m drawn to problems where technical work connects to real people, products, and decisions.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
+    <section class="section projects-section" id="work">
       <div class="container">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">02 / Projects</p>
-            <h2>Things I’ve built and worked on.</h2>
+            <p class="section-kicker">01 / Recent work</p>
+            <h2>What I’m building now.</h2>
           </div>
-          <p class="section-note">Selected technical and product work</p>
+          <p class="section-note">AI agents, developer tools, open source</p>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card featured">
-            <div class="project-number">01</div>
-            <div>
-              <div class="project-title-row">
-                <h3>Lockly</h3>
-                <span class="tag">Software + Product</span>
-              </div>
-              <p>
-                Co-founded and helped build a React Native and Expo web application, then managed a 3+ person team through design, testing, and private distribution.
-              </p>
-              <p class="project-meta">React Native · Expo · Product Design · Testing</p>
-              <p class="project-detail">Estimated 500+ downloads through private/informal distribution.</p>
+        <article class="project-card featured showcase">
+          <div class="showcase-copy">
+            <div class="project-title-row">
+              <h3>TapeGrade</h3>
+              <span class="tag">Hackathon · Solo</span>
             </div>
-          </article>
+            <p>
+              A fantasy basketball scouting desk that watches game film instead of trusting the box score.
+              It shortlists players from a connected Sleeper league, pulls short permitted clips,
+              identifies players by jersey, measures what happened on the court, and stages a roster move you confirm.
+            </p>
+            <p>
+              Built for the Meta Global AI Developer Hackathon (Indie Developer track). Every model call is capped and logged,
+              live scans never fall back to simulated results, and API keys never reach the browser.
+            </p>
+            <p class="project-meta">Python · FastAPI · React · TypeScript · Vite · ffmpeg · Meta model APIs</p>
+            <div class="project-links">
+              <a href="https://github.com/ngopinath1/TapeGrade" target="_blank" rel="noopener">Source on GitHub ↗</a>
+            </div>
+          </div>
+          <figure class="showcase-shot">
+            <img src="images/tapegrade.jpg" alt="TapeGrade dashboard showing a player shortlist, film clips, and scouting notes" width="1440" height="1050" loading="lazy" />
+          </figure>
+        </article>
 
+        <div class="project-grid">
           <article class="project-card">
             <div class="project-number">02</div>
             <div>
               <div class="project-title-row">
-                <h3>American Rocketry Challenge</h3>
-                <span class="tag">Engineering</span>
+                <h3>TraceRoot</h3>
+                <span class="tag">Open source</span>
               </div>
               <p>
-                Co-led a 10-person team through rocket design and testing. I designed payload systems and led recovery redesigns using simulation, prototypes, and repeated flight tests.
+                Contributed fixes to TraceRoot, a YC S25 open-source platform for tracing and improving AI agents.
+                In the Python SDK, I made span-attribute serialization failures stay inside the tracer instead of crashing the app being traced.
+                In the web app, I made the alert preview say clearly when data is missing.
               </p>
-              <p class="project-meta">OpenRocket · Prototyping · Systems Design</p>
-              <p class="project-detail">Advanced to nationals and finished 53rd.</p>
+              <p class="project-meta">Python · OpenTelemetry · TypeScript · React · Testing</p>
+              <div class="project-links">
+                <a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">traceroot ↗</a>
+                <a href="https://github.com/traceroot-ai/traceroot-py" target="_blank" rel="noopener">traceroot-py ↗</a>
+              </div>
             </div>
           </article>
 
@@ -134,102 +136,139 @@
             <div class="project-number">03</div>
             <div>
               <div class="project-title-row">
-                <h3>CyberPatriot</h3>
-                <span class="tag">Systems + Networking</span>
+                <h3>BrandX</h3>
+                <span class="tag">Kappa Theta Pi</span>
               </div>
               <p>
-                Served as the team’s Ubuntu and Cisco Packet Tracer lead, organized technical drills, and trained teammates on system procedures and competition standards.
+                A Kappa Theta Pi team project: an always-on intelligence layer that turns public signals
+                (reviews, Reddit, YouTube, news) into decisions for a brand’s marketing lead.
+                A daily pipeline scrapes and scores sources, clusters the reasons people give, and has agents raise alerts that link back to their sources.
               </p>
-              <p class="project-meta">Ubuntu / Linux · Cisco Packet Tracer · Networking</p>
-              <p class="project-detail">Platinum Division · National Semifinalist team.</p>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-number">04</div>
-            <div>
-              <div class="project-title-row">
-                <h3>VEX Robotics</h3>
-                <span class="tag">Robotics</span>
-              </div>
-              <p>
-                Led mechanical design and build work, including drivetrain development and pneumatics, while contributing to autonomous and driving strategy.
-              </p>
-              <p class="project-meta">Mechanical Design · Pneumatics · Robotics</p>
-              <p class="project-detail">Design &amp; Build Lead · State competition team.</p>
-            </div>
-          </article>
-
-          <article class="project-card wide">
-            <div class="project-number">05</div>
-            <div>
-              <div class="project-title-row">
-                <h3>Intro Java &amp; Python Workshops</h3>
-                <span class="tag">Teaching + Code</span>
-              </div>
-              <p>
-                Organized and taught hands-on Java and Python workshops for 10 beginners, covering programming fundamentals, debugging, and problem solving with automated code checking for feedback.
-              </p>
-              <p class="project-meta">Java · Python · Debugging · Technical Communication</p>
+              <p class="project-meta">Python · LangGraph · SQLite · LLM pipelines</p>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="earlier">
+      <div class="container">
+        <div class="section-heading light">
+          <div>
+            <p class="section-kicker">02 / Earlier projects</p>
+            <h2>Where I started building.</h2>
+          </div>
+          <p class="section-note">High school, 2022–2026</p>
+        </div>
+
+        <div class="compact-list">
+          <article>
+            <h3>Lockly</h3>
+            <p>Co-founded a React Native and Expo mobile app and managed a team of three or more through design, testing, and private distribution. About 500 downloads, all shared informally.</p>
+          </article>
+          <article>
+            <h3>American Rocketry Challenge</h3>
+            <p>Team co-captain. Designed the payload and recovery systems through simulation, prototypes, and repeated flight tests. Advanced from 1,200+ teams to nationals and finished 53rd.</p>
+          </article>
+          <article>
+            <h3>CyberPatriot</h3>
+            <p>Ubuntu and Cisco Packet Tracer lead for a Platinum Division, national semifinalist team. Ran technical drills and trained teammates.</p>
+          </article>
+          <article>
+            <h3>VEX Robotics</h3>
+            <p>Design and build lead: drivetrain, pneumatics, and autonomous strategy for a state competition team.</p>
+          </article>
+          <article>
+            <h3>Java &amp; Python workshops</h3>
+            <p>Taught 10 beginners programming fundamentals and debugging, with automated code checking so they got feedback right away.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section leadership-section" id="leadership">
+      <div class="container">
+        <p class="section-kicker">03 / Leadership &amp; experience</p>
+        <h2>Beyond the code.</h2>
+
+        <div class="timeline">
+          <div class="timeline-row">
+            <div class="timeline-when">2022–2026</div>
+            <div>
+              <h3>PASTA <span>· Board member, student-led nonprofit</span></h3>
+              <p>Ran a six-person team that reviewed and handed out $2.5K+ across 100+ student grants. The organization raised $10K+ and served 900+ people through 40+ projects with five partner groups.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="timeline-when">2024–2026</div>
+            <div>
+              <h3>FBLA <span>· Business Communication</span></h3>
+              <p>Two 1st-place district finishes, 4th at states, and 7th nationally.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="timeline-when">2024–2026</div>
+            <div>
+              <h3>American Legion Boys State <span>· Party Chair &amp; Election Chair</span></h3>
+              <p>Elected to two leadership roles for 40+ delegates. Ran party strategy and administered the elections.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="timeline-when">2022–2026</div>
+            <div>
+              <h3>Kumon <span>· Head Assistant</span></h3>
+              <p>Coordinated scheduling and training for 15+ staff and tutored 500+ students in math and reading.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="timeline-when">2022–2026</div>
+            <div>
+              <h3>Bourbon Boulevard Reserve <span>· Expediter</span></h3>
+              <p>Ran order flow across four kitchen stations for 60+ guests a night and cut average ticket times by 20%.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="awards"><strong>Awards:</strong> FBLA National Top Ten · AP Scholar with Distinction · College Board Small Town Recognition Award</p>
       </div>
     </section>
 
     <section class="section" id="skills">
       <div class="container">
-        <p class="section-kicker">03 / Skills &amp; Tech</p>
-        <h2>Tools I’ve worked with.</h2>
+        <p class="section-kicker">04 / Skills &amp; tech</p>
+        <h2>Tools I’ve shipped with.</h2>
         <div class="skills-grid">
           <div class="skill-group">
-            <h3>Programming</h3>
-            <p>Java</p>
+            <h3>Languages</h3>
             <p>Python</p>
-            <p>HTML</p>
+            <p>TypeScript</p>
+            <p>Java</p>
+            <p>HTML / CSS</p>
           </div>
           <div class="skill-group">
-            <h3>App / Product</h3>
-            <p>React Native</p>
-            <p>Expo</p>
-            <p>Software testing</p>
+            <h3>AI &amp; data</h3>
+            <p>LLM agent pipelines</p>
+            <p>LangGraph</p>
+            <p>OpenTelemetry tracing</p>
+            <p>SQLite</p>
           </div>
           <div class="skill-group">
-            <h3>Systems</h3>
-            <p>Ubuntu / Linux</p>
-            <p>Cisco Packet Tracer</p>
-            <p>Networking fundamentals</p>
+            <h3>Web &amp; apps</h3>
+            <p>FastAPI</p>
+            <p>React · Vite</p>
+            <p>React Native · Expo</p>
+            <p>Tailwind CSS</p>
           </div>
           <div class="skill-group">
-            <h3>Tools</h3>
-            <p>IntelliJ IDEA</p>
-            <p>OpenRocket</p>
-            <p>Adobe Premiere Pro</p>
+            <h3>Practice</h3>
+            <p>pytest · Vitest</p>
+            <p>Git &amp; GitHub</p>
+            <p>Linux / Ubuntu</p>
+            <p>ffmpeg</p>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="section interests-section" id="interests">
-      <div class="container split-section">
-        <div>
-          <p class="section-kicker">04 / Interests</p>
-          <h2>Outside the code.</h2>
-        </div>
-        <div>
-          <div class="interest-cloud" aria-label="Personal interests">
-            <span>AI / ML</span>
-            <span>FinTech</span>
-            <span>Startups</span>
-            <span>App Design</span>
-            <span>Weightlifting</span>
-            <span>A24 Films</span>
-            <span>Coffee</span>
-            <span>Greek Mythology</span>
-            <span>Hiking</span>
-            <span>Japanese Stationery</span>
-          </div>
-        </div>
+        <p class="interests"><strong>Outside the code:</strong> weightlifting, A24 films, coffee, Greek mythology, hiking, Japanese stationery.</p>
       </div>
     </section>
 
@@ -238,11 +277,11 @@
         <div>
           <p class="section-kicker">05 / Contact</p>
           <h2>Let’s build something.</h2>
-          <p>I’m always interested in software, product, startup, and FinTech opportunities.</p>
+          <p>Open to internships and projects in software engineering, AI/ML, and FinTech.</p>
         </div>
         <div class="contact-actions">
           <a class="button primary" href="mailto:ng567@cornell.edu">ng567@cornell.edu</a>
-          <a class="button secondary" href="Nithin_Gopinath_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+          <a class="button secondary" href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </section>
