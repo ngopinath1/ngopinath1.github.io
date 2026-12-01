@@ -11,41 +11,43 @@
   <meta property="og:url" content="https://ngopinath1.github.io/" />
   <meta property="og:image" content="https://ngopinath1.github.io/images/tapegrade.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='%23fff' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1b16'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='600' fill='%23f7f4ee' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Nithin Gopinath home">NG</a>
-      <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Nithin Gopinath home">
+        <span class="brand-mark" aria-hidden="true">NG</span>
+        <span class="brand-name">Nithin Gopinath</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
         <a href="#work">Work</a>
         <a href="#earlier">Earlier</a>
         <a href="#leadership">Leadership</a>
         <a href="#skills">Skills</a>
-        <a class="nav-resume" href="Nithin_Gopinath_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        <a class="nav-resume" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero section">
+    <section class="hero">
       <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Computer Science @ Cornell University · Class of 2030</p>
-          <h1>Nithin<br />Gopinath.</h1>
+        <div class="hero-copy-block">
+          <p class="eyebrow">Computer Science · Cornell University</p>
+          <h1>Nithin Gopinath</h1>
           <p class="hero-copy">
             I build software around AI agents: a film-analysis scouting tool for fantasy basketball,
             fixes to an open-source agent observability platform, and a brand-intelligence pipeline with my Kappa Theta Pi project team.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="#work">See my work</a>
-            <a class="button secondary" href="Nithin_Gopinath_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
-          </div>
-          <div class="social-links" aria-label="Social links">
-            <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a href="mailto:ng567@cornell.edu">Email ↗</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
           </div>
         </div>
 
@@ -57,7 +59,7 @@
           <dl>
             <div>
               <dt>Studying</dt>
-              <dd>Computer Science, B.A.<br />Cornell University</dd>
+              <dd>Computer Science, B.A.<span>Cornell University</span></dd>
             </div>
             <div>
               <dt>Building</dt>
@@ -65,13 +67,18 @@
             </div>
             <div>
               <dt>Contributing</dt>
-              <dd>TraceRoot (open source)</dd>
+              <dd>TraceRoot <span>Open source</span></dd>
             </div>
             <div>
               <dt>Member</dt>
               <dd>Kappa Theta Pi · Phi Chi Theta</dd>
             </div>
           </dl>
+          <div class="snapshot-links" aria-label="Social links">
+            <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="mailto:ng567@cornell.edu">Email ↗</a>
+          </div>
         </aside>
       </div>
     </section>
@@ -80,13 +87,16 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">01 / Recent work</p>
-            <h2>What I’m building now.</h2>
+            <p class="section-kicker"><span>01</span>Recent work</p>
+            <h2>What I’m building now</h2>
           </div>
           <p class="section-note">AI agents, developer tools, open source</p>
         </div>
 
-        <article class="project-card featured showcase">
+        <article class="project-card showcase">
+          <figure class="showcase-shot">
+            <img src="images/tapegrade.jpg" alt="TapeGrade dashboard showing a player shortlist, film clips, and scouting notes" width="1440" height="1050" />
+          </figure>
           <div class="showcase-copy">
             <div class="project-title-row">
               <h3>TapeGrade</h3>
@@ -106,46 +116,37 @@
               <a href="https://github.com/ngopinath1/TapeGrade" target="_blank" rel="noopener">Source on GitHub ↗</a>
             </div>
           </div>
-          <figure class="showcase-shot">
-            <img src="images/tapegrade.jpg" alt="TapeGrade dashboard showing a player shortlist, film clips, and scouting notes" width="1440" height="1050" loading="lazy" />
-          </figure>
         </article>
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-number">02</div>
-            <div>
-              <div class="project-title-row">
-                <h3>TraceRoot</h3>
-                <span class="tag">Open source</span>
-              </div>
-              <p>
-                Contributed fixes to TraceRoot, a YC S25 open-source platform for tracing and improving AI agents.
-                In the Python SDK, I made span-attribute serialization failures stay inside the tracer instead of crashing the app being traced.
-                In the web app, I made the alert preview say clearly when data is missing.
-              </p>
-              <p class="project-meta">Python · OpenTelemetry · TypeScript · React · Testing</p>
-              <div class="project-links">
-                <a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">traceroot ↗</a>
-                <a href="https://github.com/traceroot-ai/traceroot-py" target="_blank" rel="noopener">traceroot-py ↗</a>
-              </div>
+            <div class="project-title-row">
+              <h3><span class="project-number">02</span>TraceRoot</h3>
+              <span class="tag">Open source</span>
+            </div>
+            <p>
+              Contributed fixes to TraceRoot, a YC S25 open-source platform for tracing and improving AI agents.
+              In the Python SDK, I made span-attribute serialization failures stay inside the tracer instead of crashing the app being traced.
+              In the web app, I made the alert preview say clearly when data is missing.
+            </p>
+            <p class="project-meta">Python · OpenTelemetry · TypeScript · React · Testing</p>
+            <div class="project-links">
+              <a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">traceroot ↗</a>
+              <a href="https://github.com/traceroot-ai/traceroot-py" target="_blank" rel="noopener">traceroot-py ↗</a>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-number">03</div>
-            <div>
-              <div class="project-title-row">
-                <h3>BrandX</h3>
-                <span class="tag">Kappa Theta Pi</span>
-              </div>
-              <p>
-                A Kappa Theta Pi team project: an always-on intelligence layer that turns public signals
-                (reviews, Reddit, YouTube, news) into decisions for a brand’s marketing lead.
-                A daily pipeline scrapes and scores sources, clusters the reasons people give, and has agents raise alerts that link back to their sources.
-              </p>
-              <p class="project-meta">Python · LangGraph · SQLite · LLM pipelines</p>
+            <div class="project-title-row">
+              <h3><span class="project-number">03</span>BrandX</h3>
+              <span class="tag">Kappa Theta Pi</span>
             </div>
+            <p>
+              A Kappa Theta Pi team project: an always-on intelligence layer that turns public signals
+              (reviews, Reddit, YouTube, news) into decisions for a brand’s marketing lead.
+              A daily pipeline scrapes and scores sources, clusters the reasons people give, and has agents raise alerts that link back to their sources.
+            </p>
+            <p class="project-meta">Python · LangGraph · SQLite · LLM pipelines</p>
           </article>
         </div>
       </div>
@@ -153,10 +154,10 @@
 
     <section class="section" id="earlier">
       <div class="container">
-        <div class="section-heading light">
+        <div class="section-heading">
           <div>
-            <p class="section-kicker">02 / Earlier projects</p>
-            <h2>Where I started building.</h2>
+            <p class="section-kicker"><span>02</span>Earlier projects</p>
+            <h2>Where I started building</h2>
           </div>
           <p class="section-note">High school, 2022–2026</p>
         </div>
@@ -188,100 +189,106 @@
 
     <section class="section leadership-section" id="leadership">
       <div class="container">
-        <p class="section-kicker">03 / Leadership &amp; experience</p>
-        <h2>Beyond the code.</h2>
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker"><span>03</span>Leadership &amp; experience</p>
+            <h2>Teams I’ve run and jobs I’ve held</h2>
+          </div>
+        </div>
 
         <div class="timeline">
           <div class="timeline-row">
             <div class="timeline-when">2022–2026</div>
             <div>
-              <h3>PASTA <span>· Board member, student-led nonprofit</span></h3>
+              <h3>PASTA <span>Board member, student-led nonprofit</span></h3>
               <p>Ran a six-person team that reviewed and handed out $2.5K+ across 100+ student grants. The organization raised $10K+ and served 900+ people through 40+ projects with five partner groups.</p>
             </div>
           </div>
           <div class="timeline-row">
             <div class="timeline-when">2024–2026</div>
             <div>
-              <h3>FBLA <span>· Business Communication</span></h3>
+              <h3>FBLA <span>Business Communication</span></h3>
               <p>Two 1st-place district finishes, 4th at states, and 7th nationally.</p>
             </div>
           </div>
           <div class="timeline-row">
             <div class="timeline-when">2024–2026</div>
             <div>
-              <h3>American Legion Boys State <span>· Party Chair &amp; Election Chair</span></h3>
+              <h3>American Legion Boys State <span>Party Chair &amp; Election Chair</span></h3>
               <p>Elected to two leadership roles for 40+ delegates. Ran party strategy and administered the elections.</p>
             </div>
           </div>
           <div class="timeline-row">
             <div class="timeline-when">2022–2026</div>
             <div>
-              <h3>Kumon <span>· Head Assistant</span></h3>
+              <h3>Kumon <span>Head Assistant</span></h3>
               <p>Coordinated scheduling and training for 15+ staff and tutored 500+ students in math and reading.</p>
             </div>
           </div>
           <div class="timeline-row">
             <div class="timeline-when">2022–2026</div>
             <div>
-              <h3>Bourbon Boulevard Reserve <span>· Expediter</span></h3>
+              <h3>Bourbon Boulevard Reserve <span>Expediter</span></h3>
               <p>Ran order flow across four kitchen stations for 60+ guests a night and cut average ticket times by 20%.</p>
             </div>
           </div>
         </div>
 
-        <p class="awards"><strong>Awards:</strong> FBLA National Top Ten · AP Scholar with Distinction · College Board Small Town Recognition Award</p>
+        <div class="awards">
+          <div class="timeline-when">Awards</div>
+          <p>FBLA National Top Ten · AP Scholar with Distinction · College Board Small Town Recognition Award</p>
+        </div>
       </div>
     </section>
 
     <section class="section" id="skills">
       <div class="container">
-        <p class="section-kicker">04 / Skills &amp; tech</p>
-        <h2>Tools I’ve shipped with.</h2>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3>Languages</h3>
-            <p>Python</p>
-            <p>TypeScript</p>
-            <p>Java</p>
-            <p>HTML / CSS</p>
-          </div>
-          <div class="skill-group">
-            <h3>AI &amp; data</h3>
-            <p>LLM agent pipelines</p>
-            <p>LangGraph</p>
-            <p>OpenTelemetry tracing</p>
-            <p>SQLite</p>
-          </div>
-          <div class="skill-group">
-            <h3>Web &amp; apps</h3>
-            <p>FastAPI</p>
-            <p>React · Vite</p>
-            <p>React Native · Expo</p>
-            <p>Tailwind CSS</p>
-          </div>
-          <div class="skill-group">
-            <h3>Practice</h3>
-            <p>pytest · Vitest</p>
-            <p>Git &amp; GitHub</p>
-            <p>Linux / Ubuntu</p>
-            <p>ffmpeg</p>
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker"><span>04</span>Skills &amp; tech</p>
+            <h2>Tools I’ve shipped with</h2>
           </div>
         </div>
 
-        <p class="interests"><strong>Outside the code:</strong> weightlifting, A24 films, coffee, Greek mythology, hiking, Japanese stationery.</p>
+        <dl class="skills-table">
+          <div>
+            <dt>Languages</dt>
+            <dd><span>Python</span><span>TypeScript</span><span>Java</span><span>HTML / CSS</span></dd>
+          </div>
+          <div>
+            <dt>AI &amp; data</dt>
+            <dd><span>LLM agent pipelines</span><span>LangGraph</span><span>OpenTelemetry tracing</span><span>SQLite</span></dd>
+          </div>
+          <div>
+            <dt>Web &amp; apps</dt>
+            <dd><span>FastAPI</span><span>React · Vite</span><span>React Native · Expo</span><span>Tailwind CSS</span></dd>
+          </div>
+          <div>
+            <dt>Practice</dt>
+            <dd><span>pytest · Vitest</span><span>Git &amp; GitHub</span><span>Linux / Ubuntu</span><span>ffmpeg</span></dd>
+          </div>
+          <div>
+            <dt>Coursework</dt>
+            <dd><span>Object-Oriented Programming &amp; Data Structures</span><span>Linear Algebra</span></dd>
+          </div>
+          <div class="skills-outside">
+            <dt>Outside the code</dt>
+            <dd><span>Weightlifting</span><span>A24 films</span><span>Coffee</span><span>Greek mythology</span><span>Hiking</span><span>Japanese stationery</span></dd>
+          </div>
+        </dl>
       </div>
     </section>
 
     <section class="section contact-section" id="contact">
       <div class="container contact-card">
         <div>
-          <p class="section-kicker">05 / Contact</p>
-          <h2>Let’s build something.</h2>
-          <p>Open to internships and projects in software engineering, AI/ML, and FinTech.</p>
+          <p class="section-kicker"><span>05</span>Contact</p>
+          <h2>Open to working and connecting</h2>
+          <p>Software engineering, AI/ML, and FinTech</p>
         </div>
         <div class="contact-actions">
           <a class="button primary" href="mailto:ng567@cornell.edu">ng567@cornell.edu</a>
-          <a class="button secondary" href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -289,9 +296,30 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 Nithin Gopinath</span>
-      <span>Ithaca, New York</span>
+      <span>© 2026 Nithin Gopinath · Ithaca, New York</span>
+      <span class="footer-links">
+        <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:ng567@cornell.edu">Email</a>
+      </span>
     </div>
   </footer>
+
+  <script src="swarm.js" defer></script>
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-nav');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+    });
+    nav.addEventListener('click', (e) => {
+      if (e.target.closest('a')) {
+        toggle.setAttribute('aria-expanded', 'false');
+        nav.classList.remove('is-open');
+      }
+    });
+  </script>
 </body>
 </html>
