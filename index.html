@@ -5,321 +5,342 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nithin Gopinath</title>
   <meta name="description" content="Nithin Gopinath studies Computer Science at Cornell and builds AI agent tools: TapeGrade, open-source fixes to TraceRoot, and BrandX with Kappa Theta Pi." />
+  <meta name="theme-color" content="#0b0b0a" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nithin Gopinath" />
   <meta property="og:description" content="Cornell CS student building AI agent tools and open-source software." />
   <meta property="og:url" content="https://ngopinath1.github.io/" />
-  <meta property="og:image" content="https://ngopinath1.github.io/images/tapegrade.jpg" />
+  <meta property="og:image" content="https://ngopinath1.github.io/images/portfolio-screenshots/06-scouting-report.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1b16'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='600' fill='%23f7f4ee' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0a'/%3E%3Ccircle cx='22' cy='32' r='4' fill='%23ece8e1'/%3E%3Ccircle cx='42' cy='32' r='4' fill='%23e2553f'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif&family=JetBrains+Mono:wght@400&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <canvas class="field" aria-hidden="true"></canvas>
+
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Nithin Gopinath home">
-        <span class="brand-mark" aria-hidden="true">NG</span>
-        <span class="brand-name">Nithin Gopinath</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#earlier">Earlier</a>
-        <a href="#leadership">Leadership</a>
-        <a href="#skills">Skills</a>
-        <a class="nav-resume" href="#contact">Contact</a>
-      </nav>
-    </div>
+    <a class="identity" href="#top">
+      <span class="identity-name">Nithin Gopinath</span>
+      <span class="identity-sub">Computer Science · Cornell University</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#archive">Archive</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy-block">
-          <p class="eyebrow">Computer Science · Cornell University</p>
-          <h1>Nithin Gopinath</h1>
-          <p class="hero-copy">
-            I build software around AI agents: a film-analysis scouting tool for fantasy basketball,
-            fixes to an open-source agent observability platform, and a brand-intelligence pipeline with my Kappa Theta Pi project team.
+  <main>
+    <!-- Opening: the particle field is the content; identity and index frame it -->
+    <section class="intro" id="top" aria-label="Introduction">
+      <div class="intro-foot">
+        <div class="intro-left">
+          <p class="intro-line">I build software around AI agents.</p>
+          <p class="hint"><span class="hint-rule" aria-hidden="true"></span>Scroll<span class="hint-pointer"> · move through the field</span></p>
+        </div>
+        <nav class="index" aria-label="Selected work">
+          <p class="label">Selected work</p>
+          <ol>
+            <li><a href="#tapegrade"><span class="index-num">01</span><span class="index-name">TapeGrade</span><span class="index-note">Film-analysis scouting for fantasy basketball</span></a></li>
+            <li><a href="#traceroot"><span class="index-num">02</span><span class="index-name">TraceRoot</span><span class="index-note">Open-source contributions</span></a></li>
+            <li><a href="#brandx"><span class="index-num">03</span><span class="index-name">BrandX</span><span class="index-note">AI agent project with Kappa Theta Pi</span></a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Construction: particles trace these tiles, then agents carry them in -->
+    <section class="build" aria-labelledby="work-title">
+      <span class="anchor" id="work" aria-hidden="true"></span>
+      <div class="build-stage">
+        <div class="board">
+          <div class="board-head" data-piece="head">
+            <p class="label">01–03</p>
+            <h2 id="work-title" class="display">Selected work</h2>
+          </div>
+
+          <article class="tile tile-tg" aria-labelledby="tile-tg">
+            <div class="tile-frame" data-piece="tg-frame" data-slot="0"></div>
+            <a class="tile-media" href="#tapegrade" data-piece="tg-shot" data-slot="1" aria-label="TapeGrade case study">
+              <img src="images/portfolio-screenshots/06-scouting-report.jpg" alt="TapeGrade scouting report for a player, with recent fantasy points, minutes and a confidence score" width="1920" height="1333" />
+            </a>
+            <div class="tile-cap" data-piece="tg-cap">
+              <p class="tile-num">01</p>
+              <div>
+                <h3 id="tile-tg" class="tile-title">TapeGrade</h3>
+                <p class="tile-note">Solo hackathon build · Watches game film instead of trusting the box score</p>
+              </div>
+              <p class="tile-links"><a href="#tapegrade">Case study</a><a href="https://github.com/ngopinath1/TapeGrade" target="_blank" rel="noopener">Source ↗</a></p>
+            </div>
+          </article>
+
+          <article class="tile tile-tr" aria-labelledby="tile-tr">
+            <div class="tile-frame" data-piece="tr-frame" data-slot="2"></div>
+            <div class="tile-cap tile-cap-tall" data-piece="tr-cap">
+              <p class="tile-num">02</p>
+              <div>
+                <h3 id="tile-tr" class="tile-title">TraceRoot</h3>
+                <p class="tile-note">Open-source fixes to a YC S25 platform for tracing and improving AI agents</p>
+                <ul class="tile-list">
+                  <li><span>Python SDK</span>Serialization failures stay inside the tracer</li>
+                  <li><span>Web app</span>Alert preview says clearly when data is missing</li>
+                </ul>
+              </div>
+              <p class="tile-links"><a href="#traceroot">Case study</a><a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">Source ↗</a></p>
+            </div>
+          </article>
+
+          <article class="tile tile-bx" aria-labelledby="tile-bx">
+            <div class="tile-frame" data-piece="bx-frame" data-slot="3"></div>
+            <ol class="flow" data-piece="bx-flow" data-slot="4" aria-label="BrandX pipeline">
+              <li>Scrape</li><li>Score</li><li>Cluster</li><li>Alert</li>
+            </ol>
+            <div class="tile-cap" data-piece="bx-cap">
+              <p class="tile-num">03</p>
+              <div>
+                <h3 id="tile-bx" class="tile-title">BrandX</h3>
+                <p class="tile-note">Kappa Theta Pi team project · Public signals into decisions for a marketing lead</p>
+              </div>
+              <p class="tile-links"><a href="#brandx">Case study</a></p>
+            </div>
+          </article>
+        </div>
+        <svg class="guides" aria-hidden="true"></svg>
+        <div class="agents" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Case studies -->
+    <section class="projects" id="projects" aria-label="Projects">
+      <article class="case case-tg" id="tapegrade" aria-labelledby="tg-title">
+        <header class="case-head">
+          <p class="label">01 · Primary project</p>
+          <h2 id="tg-title" class="display case-title">TapeGrade</h2>
+          <p class="case-meta">Hackathon · Solo</p>
+        </header>
+        <figure class="case-shot carousel" aria-roledescription="carousel" aria-label="TapeGrade screenshots">
+          <ul class="carousel-track" tabindex="0">
+            <li class="carousel-slide" aria-roledescription="slide" aria-label="1 of 5: Scouting report" data-cap="Scouting report">
+              <img src="images/portfolio-screenshots/06-scouting-report.jpg" alt="TapeGrade scouting report for a player, with recent fantasy points, minutes and a confidence score" width="1920" height="1333" />
+            </li>
+            <li class="carousel-slide" aria-roledescription="slide" aria-label="2 of 5: Film analysis" data-cap="Film analysis">
+              <img data-src="images/portfolio-screenshots/07-film-analysis.jpg" alt="Game film with the target player and the ball tracked frame by frame" width="1920" height="1333" />
+            </li>
+            <li class="carousel-slide" aria-roledescription="slide" aria-label="3 of 5: Scouting desk" data-cap="Scouting desk">
+              <img data-src="images/portfolio-screenshots/01-scouting-desk.jpg" alt="Scouting desk with a connected league, a scan prompt and a ranked list of available players" width="1920" height="1333" />
+            </li>
+            <li class="carousel-slide" aria-roledescription="slide" aria-label="4 of 5: Film library" data-cap="Film library">
+              <img data-src="images/portfolio-screenshots/04-film-library.jpg" alt="Film library of short highlight clips saved for scouting" width="1920" height="1333" />
+            </li>
+            <li class="carousel-slide" aria-roledescription="slide" aria-label="5 of 5: Roster" data-cap="Roster">
+              <img data-src="images/portfolio-screenshots/02-roster.jpg" alt="Roster table with each player's recent fantasy points and trend lines" width="1920" height="1333" />
+            </li>
+          </ul>
+          <figcaption class="carousel-bar">
+            <span class="carousel-cap" aria-live="polite">Scouting report</span>
+            <span class="carousel-count"><span class="carousel-i">1</span> / 5</span>
+            <button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous screenshot">←</button>
+            <button class="carousel-btn" type="button" data-dir="1" aria-label="Next screenshot">→</button>
+          </figcaption>
+        </figure>
+        <div class="case-body">
+          <p class="case-lede">A fantasy basketball scouting desk that watches game film instead of trusting the box score.</p>
+          <p>It shortlists players from a connected Sleeper league, pulls short permitted clips, identifies players by jersey, measures what happened on the court, and stages a roster move you confirm.</p>
+          <p>Built for the Meta Global AI Developer Hackathon (Indie Developer track).</p>
+          <details class="more">
+            <summary>Guardrails</summary>
+            <ul>
+              <li>Every model call is capped and logged</li>
+              <li>Live scans never fall back to simulated results</li>
+              <li>API keys never reach the browser</li>
+            </ul>
+          </details>
+          <p class="stack">Python · FastAPI · React · TypeScript · Vite · ffmpeg · Meta model APIs</p>
+          <p class="case-links"><a href="https://github.com/ngopinath1/TapeGrade" target="_blank" rel="noopener">Source on GitHub ↗</a></p>
+        </div>
+      </article>
+
+      <article class="case case-tr" id="traceroot" aria-labelledby="tr-title">
+        <header class="case-head">
+          <p class="label">02 · Open source</p>
+          <h2 id="tr-title" class="display case-title">TraceRoot</h2>
+          <p class="case-meta">Contributor</p>
+        </header>
+        <div class="case-context">
+          <p class="case-lede">Fixes to TraceRoot, a YC S25 open-source platform for tracing and improving AI agents.</p>
+          <p class="stack">Python · OpenTelemetry · TypeScript · React · Testing</p>
+          <p class="case-links">
+            <a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">traceroot ↗</a>
+            <a href="https://github.com/traceroot-ai/traceroot-py" target="_blank" rel="noopener">traceroot-py ↗</a>
           </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#work">See my work</a>
-            <a class="button secondary" href="#contact">Get in touch</a>
-          </div>
         </div>
+        <ol class="changes" aria-label="My contributions">
+          <li>
+            <p class="change-area">Python SDK</p>
+            <p>Made span-attribute serialization failures stay inside the tracer instead of crashing the app being traced.</p>
+          </li>
+          <li>
+            <p class="change-area">Web app</p>
+            <p>Made the alert preview say clearly when data is missing.</p>
+          </li>
+        </ol>
+      </article>
 
-        <aside class="snapshot" aria-label="Quick profile">
-          <div class="snapshot-top">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Now</span>
-          </div>
-          <dl>
-            <div>
-              <dt>Studying</dt>
-              <dd>Computer Science, B.A.<span>Cornell University</span></dd>
-            </div>
-            <div>
-              <dt>Building</dt>
-              <dd>TapeGrade · BrandX</dd>
-            </div>
-            <div>
-              <dt>Contributing</dt>
-              <dd>TraceRoot <span>Open source</span></dd>
-            </div>
-            <div>
-              <dt>Member</dt>
-              <dd>Kappa Theta Pi · Phi Chi Theta</dd>
-            </div>
-          </dl>
-          <div class="snapshot-links" aria-label="Social links">
-            <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a href="mailto:ng567@cornell.edu">Email ↗</a>
-          </div>
-        </aside>
-      </div>
+      <article class="case case-bx" id="brandx" aria-labelledby="bx-title">
+        <header class="case-head">
+          <p class="label">03 · Team project</p>
+          <h2 id="bx-title" class="display case-title">BrandX</h2>
+          <p class="case-meta">Kappa Theta Pi</p>
+        </header>
+        <div class="pipeline" role="img" aria-label="Pipeline: public sources are scraped and scored, reasons are clustered, and agents raise alerts that link back to sources">
+          <p class="pipeline-sources"><span>Reviews</span><span>Reddit</span><span>YouTube</span><span>News</span></p>
+          <ol class="pipeline-steps">
+            <li><span class="step-num">1</span>Scrape and score sources</li>
+            <li><span class="step-num">2</span>Cluster the reasons people give</li>
+            <li><span class="step-num">3</span>Agents raise alerts</li>
+            <li><span class="step-num">4</span>Alerts link back to their sources</li>
+          </ol>
+        </div>
+        <div class="case-body case-body-wide">
+          <p class="case-lede">An always-on intelligence layer that turns public signals into decisions for a brand’s marketing lead.</p>
+          <p>A daily pipeline scrapes and scores sources, clusters the reasons people give, and has agents raise alerts that link back to their sources.</p>
+          <p class="stack">Python · LangGraph · SQLite · LLM pipelines</p>
+        </div>
+      </article>
     </section>
 
-    <section class="section projects-section" id="work">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker"><span>01</span>Recent work</p>
-            <h2>What I’m building now</h2>
-          </div>
-          <p class="section-note">AI agents, developer tools, open source</p>
-        </div>
-
-        <article class="project-card showcase">
-          <figure class="showcase-shot">
-            <img src="images/tapegrade.jpg" alt="TapeGrade dashboard showing a player shortlist, film clips, and scouting notes" width="1440" height="1050" />
-          </figure>
-          <div class="showcase-copy">
-            <div class="project-title-row">
-              <h3>TapeGrade</h3>
-              <span class="tag">Hackathon · Solo</span>
-            </div>
-            <p>
-              A fantasy basketball scouting desk that watches game film instead of trusting the box score.
-              It shortlists players from a connected Sleeper league, pulls short permitted clips,
-              identifies players by jersey, measures what happened on the court, and stages a roster move you confirm.
-            </p>
-            <p>
-              Built for the Meta Global AI Developer Hackathon (Indie Developer track). Every model call is capped and logged,
-              live scans never fall back to simulated results, and API keys never reach the browser.
-            </p>
-            <p class="project-meta">Python · FastAPI · React · TypeScript · Vite · ffmpeg · Meta model APIs</p>
-            <div class="project-links">
-              <a href="https://github.com/ngopinath1/TapeGrade" target="_blank" rel="noopener">Source on GitHub ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-title-row">
-              <h3><span class="project-number">02</span>TraceRoot</h3>
-              <span class="tag">Open source</span>
-            </div>
-            <p>
-              Contributed fixes to TraceRoot, a YC S25 open-source platform for tracing and improving AI agents.
-              In the Python SDK, I made span-attribute serialization failures stay inside the tracer instead of crashing the app being traced.
-              In the web app, I made the alert preview say clearly when data is missing.
-            </p>
-            <p class="project-meta">Python · OpenTelemetry · TypeScript · React · Testing</p>
-            <div class="project-links">
-              <a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener">traceroot ↗</a>
-              <a href="https://github.com/traceroot-ai/traceroot-py" target="_blank" rel="noopener">traceroot-py ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-title-row">
-              <h3><span class="project-number">03</span>BrandX</h3>
-              <span class="tag">Kappa Theta Pi</span>
-            </div>
-            <p>
-              A Kappa Theta Pi team project: an always-on intelligence layer that turns public signals
-              (reviews, Reddit, YouTube, news) into decisions for a brand’s marketing lead.
-              A daily pipeline scrapes and scores sources, clusters the reasons people give, and has agents raise alerts that link back to their sources.
-            </p>
-            <p class="project-meta">Python · LangGraph · SQLite · LLM pipelines</p>
-          </article>
-        </div>
-      </div>
+    <!-- Archive -->
+    <section class="section archive" id="archive" aria-labelledby="archive-title">
+      <header class="section-head">
+        <p class="label">Archive</p>
+        <h2 id="archive-title" class="display">Where I started building</h2>
+        <p class="section-note">High school, 2022–2026</p>
+      </header>
+      <ol class="rows">
+        <li>
+          <span class="row-name">Lockly</span>
+          <span class="row-role">Co-founder</span>
+          <p>Co-founded a React Native and Expo mobile app and managed a team of three or more through design, testing, and private distribution. About 500 downloads, all shared informally.</p>
+        </li>
+        <li>
+          <span class="row-name">American Rocketry Challenge</span>
+          <span class="row-role">Team co-captain</span>
+          <p>Designed the payload and recovery systems through simulation, prototypes, and repeated flight tests. Advanced from 1,200+ teams to nationals and finished 53rd.</p>
+        </li>
+        <li>
+          <span class="row-name">CyberPatriot</span>
+          <span class="row-role">Ubuntu and Cisco lead</span>
+          <p>Ubuntu and Cisco Packet Tracer lead for a Platinum Division, national semifinalist team. Ran technical drills and trained teammates.</p>
+        </li>
+        <li>
+          <span class="row-name">VEX Robotics</span>
+          <span class="row-role">Design and build lead</span>
+          <p>Drivetrain, pneumatics, and autonomous strategy for a state competition team.</p>
+        </li>
+        <li>
+          <span class="row-name">Java &amp; Python workshops</span>
+          <span class="row-role">Instructor</span>
+          <p>Taught 10 beginners programming fundamentals and debugging, with automated code checking so they got feedback right away.</p>
+        </li>
+      </ol>
     </section>
 
-    <section class="section" id="earlier">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker"><span>02</span>Earlier projects</p>
-            <h2>Where I started building</h2>
-          </div>
-          <p class="section-note">High school, 2022–2026</p>
-        </div>
+    <!-- About & experience -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <header class="section-head">
+        <p class="label">About &amp; experience</p>
+        <h2 id="about-title" class="display">Study, teams, and work</h2>
+      </header>
 
-        <div class="compact-list">
-          <article>
-            <h3>Lockly</h3>
-            <p>Co-founded a React Native and Expo mobile app and managed a team of three or more through design, testing, and private distribution. About 500 downloads, all shared informally.</p>
-          </article>
-          <article>
-            <h3>American Rocketry Challenge</h3>
-            <p>Team co-captain. Designed the payload and recovery systems through simulation, prototypes, and repeated flight tests. Advanced from 1,200+ teams to nationals and finished 53rd.</p>
-          </article>
-          <article>
-            <h3>CyberPatriot</h3>
-            <p>Ubuntu and Cisco Packet Tracer lead for a Platinum Division, national semifinalist team. Ran technical drills and trained teammates.</p>
-          </article>
-          <article>
-            <h3>VEX Robotics</h3>
-            <p>Design and build lead: drivetrain, pneumatics, and autonomous strategy for a state competition team.</p>
-          </article>
-          <article>
-            <h3>Java &amp; Python workshops</h3>
-            <p>Taught 10 beginners programming fundamentals and debugging, with automated code checking so they got feedback right away.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section leadership-section" id="leadership">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker"><span>03</span>Leadership &amp; experience</p>
-            <h2>Teams I’ve run and jobs I’ve held</h2>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-row">
-            <div class="timeline-when">2022–2026</div>
-            <div>
-              <h3>PASTA <span>Board member, student-led nonprofit</span></h3>
-              <p>Ran a six-person team that reviewed and handed out $2.5K+ across 100+ student grants. The organization raised $10K+ and served 900+ people through 40+ projects with five partner groups.</p>
-            </div>
-          </div>
-          <div class="timeline-row">
-            <div class="timeline-when">2024–2026</div>
-            <div>
-              <h3>FBLA <span>Business Communication</span></h3>
-              <p>Two 1st-place district finishes, 4th at states, and 7th nationally.</p>
-            </div>
-          </div>
-          <div class="timeline-row">
-            <div class="timeline-when">2024–2026</div>
-            <div>
-              <h3>American Legion Boys State <span>Party Chair &amp; Election Chair</span></h3>
-              <p>Elected to two leadership roles for 40+ delegates. Ran party strategy and administered the elections.</p>
-            </div>
-          </div>
-          <div class="timeline-row">
-            <div class="timeline-when">2022–2026</div>
-            <div>
-              <h3>Kumon <span>Head Assistant</span></h3>
-              <p>Coordinated scheduling and training for 15+ staff and tutored 500+ students in math and reading.</p>
-            </div>
-          </div>
-          <div class="timeline-row">
-            <div class="timeline-when">2022–2026</div>
-            <div>
-              <h3>Bourbon Boulevard Reserve <span>Expediter</span></h3>
-              <p>Ran order flow across four kitchen stations for 60+ guests a night and cut average ticket times by 20%.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="awards">
-          <div class="timeline-when">Awards</div>
-          <p>FBLA National Top Ten · AP Scholar with Distinction · College Board Small Town Recognition Award</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker"><span>04</span>Skills &amp; tech</p>
-            <h2>Tools I’ve shipped with</h2>
-          </div>
-        </div>
-
-        <dl class="skills-table">
-          <div>
-            <dt>Languages</dt>
-            <dd><span>Python</span><span>TypeScript</span><span>Java</span><span>HTML / CSS</span></dd>
-          </div>
-          <div>
-            <dt>AI &amp; data</dt>
-            <dd><span>LLM agent pipelines</span><span>LangGraph</span><span>OpenTelemetry tracing</span><span>SQLite</span></dd>
-          </div>
-          <div>
-            <dt>Web &amp; apps</dt>
-            <dd><span>FastAPI</span><span>React · Vite</span><span>React Native · Expo</span><span>Tailwind CSS</span></dd>
-          </div>
-          <div>
-            <dt>Practice</dt>
-            <dd><span>pytest · Vitest</span><span>Git &amp; GitHub</span><span>Linux / Ubuntu</span><span>ffmpeg</span></dd>
-          </div>
-          <div>
-            <dt>Coursework</dt>
-            <dd><span>Object-Oriented Programming &amp; Data Structures</span><span>Linear Algebra</span></dd>
-          </div>
-          <div class="skills-outside">
-            <dt>Outside the code</dt>
-            <dd><span>Weightlifting</span><span>A24 films</span><span>Coffee</span><span>Greek mythology</span><span>Hiking</span><span>Japanese stationery</span></dd>
-          </div>
+      <div class="about-grid">
+        <dl class="facts">
+          <div><dt>Education</dt><dd>Cornell University<span>B.A. Computer Science</span></dd></div>
+          <div><dt>Coursework</dt><dd>Object-Oriented Programming &amp; Data Structures<span>Linear Algebra</span></dd></div>
+          <div><dt>Member</dt><dd>Kappa Theta Pi<span>Phi Chi Theta</span></dd></div>
+          <div><dt>Open to</dt><dd>Software engineering, AI/ML, and FinTech</dd></div>
         </dl>
+
+        <div class="experience">
+          <ol class="timeline" aria-label="Leadership and experience">
+            <li>
+              <span class="when">2022–2026</span>
+              <div><h3>PASTA <span>Board member, student-led nonprofit</span></h3>
+              <p>Ran a six-person team that reviewed and handed out $2.5K+ across 100+ student grants. The organization raised $10K+ and served 900+ people through 40+ projects with five partner groups.</p></div>
+            </li>
+            <li>
+              <span class="when">2024–2026</span>
+              <div><h3>FBLA <span>Business Communication</span></h3>
+              <p>Two 1st-place district finishes, 4th at states, and 7th nationally.</p></div>
+            </li>
+            <li>
+              <span class="when">2024–2026</span>
+              <div><h3>American Legion Boys State <span>Party Chair &amp; Election Chair</span></h3>
+              <p>Elected to two leadership roles for 40+ delegates. Ran party strategy and administered the elections.</p></div>
+            </li>
+            <li>
+              <span class="when">2022–2026</span>
+              <div><h3>Kumon <span>Head Assistant</span></h3>
+              <p>Coordinated scheduling and training for 15+ staff and tutored 500+ students in math and reading.</p></div>
+            </li>
+            <li>
+              <span class="when">2022–2026</span>
+              <div><h3>Bourbon Boulevard Reserve <span>Expediter</span></h3>
+              <p>Ran order flow across four kitchen stations for 60+ guests a night and cut average ticket times by 20%.</p></div>
+            </li>
+          </ol>
+
+          <dl class="capabilities">
+            <div><dt>Awards</dt><dd>FBLA National Top Ten · AP Scholar with Distinction · College Board Small Town Recognition Award</dd></div>
+            <div><dt>Languages</dt><dd>Python · TypeScript · Java · HTML / CSS</dd></div>
+            <div><dt>AI &amp; data</dt><dd>LLM agent pipelines · LangGraph · OpenTelemetry tracing · SQLite</dd></div>
+            <div><dt>Web &amp; apps</dt><dd>FastAPI · React · Vite · React Native · Expo · Tailwind CSS</dd></div>
+            <div><dt>Practice</dt><dd>pytest · Vitest · Git &amp; GitHub · Linux / Ubuntu · ffmpeg</dd></div>
+            <div><dt>Outside the code</dt><dd>Weightlifting · A24 films · Coffee · Greek mythology · Hiking · Japanese stationery</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-card">
-        <div>
-          <p class="section-kicker"><span>05</span>Contact</p>
-          <h2>Open to working and connecting</h2>
-          <p>Software engineering, AI/ML, and FinTech</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:ng567@cornell.edu">ng567@cornell.edu</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <p class="label">Contact</p>
+      <h2 id="contact-title" class="display contact-title">Open to working and connecting</h2>
+      <p class="contact-note">Software engineering, AI/ML, and FinTech</p>
+      <p class="contact-links">
+        <a class="contact-email" href="mailto:ng567@cornell.edu">ng567@cornell.edu</a>
+        <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </p>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Nithin Gopinath · Ithaca, New York</span>
-      <span class="footer-links">
-        <a href="https://github.com/ngopinath1" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/nithinsgopinath" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:ng567@cornell.edu">Email</a>
-      </span>
-    </div>
+    <span>© 2026 Nithin Gopinath</span>
+    <span>Ithaca, New York</span>
   </footer>
 
-  <script src="swarm.js" defer></script>
+  <script src="field.js?v=6" defer></script>
+  <script src="swarm.js?v=13" defer></script>
+  <script src="carousel.js?v=1" defer></script>
   <script>
-    const toggle = document.querySelector('.nav-toggle');
-    const nav = document.getElementById('primary-nav');
-    toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!open));
-      nav.classList.toggle('is-open', !open);
-    });
-    nav.addEventListener('click', (e) => {
-      if (e.target.closest('a')) {
-        toggle.setAttribute('aria-expanded', 'false');
-        nav.classList.remove('is-open');
-      }
-    });
+    (() => {
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('primary-nav');
+      const set = (open) => { toggle.setAttribute('aria-expanded', String(open)); nav.classList.toggle('is-open', open); };
+      toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+      const header = document.querySelector('.site-header');
+      const onScroll = () => header.classList.toggle('is-solid', window.scrollY > window.innerHeight * 0.85);
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
   </script>
 </body>
 </html>
